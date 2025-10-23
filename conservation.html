@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>Conservation — Gedu</title><link rel="stylesheet" href="style.css"/></head>
+<body>
+<header class="site-header"><div class="header-inner"><div class="brand"><img src="assets/bird-logo.svg" alt="logo" class="logo"><h1>Gedu Bird Watching Club</h1></div><nav class="main-nav"><a href="index.html">Home</a><a href="about.html">About</a><a href="birds.html">Birds</a><a href="tours.html">Tours</a><a href="conservation.html">Conservation</a><a href="contact.html">Contact</a></nav></div></header>
+
+<main class="container section">
+  <h2>Conservation & Research</h2>
+  <div id="conservationText"></div>
+  <h3>How you can help</h3>
+  <ul class="help-list">
+    <li>Participate in citizen science surveys and monthly counts.</li>
+    <li>Follow leave-no-trace rules during visits and tours.</li>
+    <li>Support local community ecotourism initiatives and home stays.</li>
+    <li>Donate to local habitat restoration projects (details in Resources).</li>
+  </ul>
+</main>
+
+<footer class="site-footer"><div class="container"><p>© 2025 Gedu Bird Watching Club</p></div></footer>
+
+<script>fetch('data/content.json').then(r=>r.json()).then(d=>document.getElementById('conservationText').innerHTML = d.conservationHTML || d.conservation || '');</script>
+</body>
+</html>

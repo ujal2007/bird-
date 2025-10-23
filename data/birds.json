@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Himalayan Monal",
+    "family": "Phasianidae",
+    "season": "Year-round (higher elevations in summer)",
+    "image": "images/bird1.jpg",
+    "short": "Bhutan's national bird with iridescent plumage.",
+    "long": "<p>The Himalayan Monal is a large pheasant known for the male's dazzling metallic colors. Found on forest edges and alpine meadows.</p>"
+  },
+  {
+    "name": "Rufous-necked Hornbill",
+    "family": "Bucerotidae",
+    "season": "Breeding spring to early summer",
+    "image": "images/bird2.jpg",
+    "short": "Large hornbill with chestnut neck and curved bill.",
+    "long": "<p>Important seed disperser; nests in tree cavities and needs old trees for breeding.</p>"
+  },
+  {
+    "name": "Great Barbet",
+    "family": "Megalaimidae",
+    "season": "Resident",
+    "image": "images/bird3.jpg",
+    "short": "Large barbet with deep calls in early morning.",
+    "long": "<p>Feeds on fruits and insects; conspicuous by voice in tall broad-leaved patches.</p>"
+  }
+]

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>About — Gedu Bird Watching Club</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <img src="assets/bird-logo.svg" alt="logo" class="logo">
+        <div><h1>Gedu Bird Watching Club</h1></div>
+      </div>
+      <nav class="main-nav"><a href="index.html">Home</a><a href="about.html">About</a><a href="birds.html">Birds</a><a href="tours.html">Tours</a><a href="contact.html">Contact</a></nav>
+    </div>
+  </header>
+
+  <main class="container section">
+    <h2>About Gedu Bird Watching Club</h2>
+    <div id="aboutTextFull"></div>
+  </main>
+
+  <footer class="site-footer"><div class="container"><p>© 2025 Gedu Bird Watching Club</p></div></footer>
+  <script>
+    // Load same about content
+    fetch('data/content.json').then(r=>r.json()).then(d=>{
+      document.getElementById('aboutTextFull').innerHTML = d.aboutHTML || d.about || '';
+    });
+  </script>
+</body>
+</html>

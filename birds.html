@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Bird Species — Gedu</title>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<header class="site-header"><div class="header-inner"><div class="brand"><img src="assets/favicon.png" alt="logo" class="logo"><h1>Gedu Bird Watching Club</h1></div><nav class="main-nav"><a href="index.html">Home</a><a href="about.html">About</a><a href="birds.html">Birds</a><a href="tours.html">Tours</a><a href="contact.html">Contact</a></nav></div></header>
+
+<main class="container section">
+  <h2>Bird Species — Field Notes</h2>
+  <p class="intro">The species below are examples of what visitors often encounter around Gedu. Click details to read more.</p>
+  <div id="birdList" class="cards-grid"></div>
+</main>
+
+<footer class="site-footer"><div class="container"><p>© 2025 Gedu Bird Watching Club</p></div></footer>
+<script>
+fetch('data/birds.json').then(r=>r.json()).then(birds=>{
+  const el=document.getElementById('birdList');
+  el.innerHTML=birds.map(b=>`
+    <article class="card">
+      <img src="${b.image}" alt="${b.name}">
+      <h4>${b.name}</h4>
+      <p class="small"><strong>Family:</strong> ${b.family} • <strong>Season:</strong> ${b.season}</p>
+      <p class="small">${b.short}</p>
+      <details><summary>Field notes</summary><div style="margin-top:0.5rem">${b.long}</div></details>
+    </article>
+  `).join('');
+});
+</script>
+</body>
+</html>

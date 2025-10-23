@@ -1,0 +1,20 @@
+{
+  "about": "<h4>Our story</h4><p>The Gedu Bird Watching Club started as a small group of students and teachers in 2015 who shared a common interest: the birds that visit our hills and the forests that shelter them. Over the years the club grew into a community that welcomes students, local residents, and international visitors. Our work combines education, field observations, responsible birding, and collaboration with conservation partners. We believe that connecting people with nature is the first step toward protecting it.</p><h4>Why Gedu?</h4><p>Gedu lies at a crossroads of ecological zones. The surrounding landscape rises from subtropical foothills into cooler montane forests within a short distance. This topographic and climatic variety creates habitat diversity that supports many bird species \u2014 from lowland flycatchers to high-altitude pheasants.</p>",
+  "aboutHTML": null,
+  "conservation": "<p>Conservation in Gedu is local and hands-on. The club contributes to habitat monitoring, native tree planting, and public awareness campaigns. Many bird species depend on old trees, intact undergrowth, and clean water. We organize habitat restoration weekends where students and volunteers plant native shrubs and remove invasive species along springs and stream buffers.</p>",
+  "conservationHTML": null,
+  "resources": "<h4>Visitor guide highlights</h4><p>Before you travel to Gedu, here are some practical tips. Bhutan requires a visa arranged through a tour operator for most visitors; independent travel rules differ for specific nationalities. Check the Government of Bhutan's tourism guidance and work with a registered operator. For birdwatchers, consider these practical points: travel light, bring binoculars, pack neutral clothing for camouflage, and a small field journal. Respect local culture: dress modestly in towns and follow local etiquette when visiting villages.</p>",
+  "resourcesHTML": null,
+  "itineraries": [
+    {
+      "title": "2-day Gedu Weekend Birding",
+      "summary": "A short, focused trip suitable for visitors passing through. Includes a dawn walk, village trail and a late afternoon river-side search.",
+      "details": "<ol><li><strong>Day 1 \u2014 morning:</strong> Arrival and orientation; easy walk around Gedu school grounds to warm up and spot common species. <strong>Afternoon:</strong> Visit a nearby riverine area searching for kingfishers and drongos.</li><li><strong>Day 2 \u2014 dawn:</strong> Pre-dawn departure to nearby montane edge for passerines and a chance at seeing higher-elevation species.</li></ol>"
+    },
+    {
+      "title": "4-day Immersion: Gedu & foothill forests",
+      "summary": "For visitors with time to explore more habitat types: lowland patches, montane ridge-lines, and village agroforestry.",
+      "details": "<ol><li><strong>Day 1:</strong> Arrival and orientation with a local family. <strong>Day 2:</strong> Full day guided birding in lowland forest. <strong>Day 3:</strong> Ridge-line hike. <strong>Day 4:</strong> Community project and departure.</li></ol>"
+    }
+  ]
+}
